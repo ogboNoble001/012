@@ -1,0 +1,19 @@
+  <div class="divDescs marquee flex-row diff4">
+    <div class="marquee-content flex-">
+    <img src="/img_assets/Screenshot_20250814-193811.jpg" alt="">
+    <img src="/img_assets/IMG_20250815_000836.jpg" alt="">
+    <img src="/img_assets/Screenshot_20250814-193811~3.jpg" alt="">
+    <img src="/img_assets/Screenshot_20250814-193811~4.jpg" alt="">
+    <img src="/img_assets/Screenshot_20250814-193811~5.jpg" alt="">
+  </div>
+  </div>
+ 
+ 
+ @keyframes scroller {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
